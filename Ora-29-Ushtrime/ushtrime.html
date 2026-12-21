@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+    <link rel="stylesheet" href="ushtrime.css">
+    <script src="ushtrime.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Restaurant Menu</h1>
+            <p>Choose your favorite dishes!</p>
+        </header>
+
+        <div class="content">
+
+            <!-- MENU SECTION -->
+            <section class="menu">
+                <h2>Our Menu</h2>
+                <div id="menu-list"></div>
+            </section>
+
+            <!-- ORDER SECTION -->
+            <section class="order">
+                <h2>Your Order</h2>
+
+                <input
+                    type="text"
+                    id="customer"
+                    placeholder="Enter customer name"
+                >
+
+                <div id="order-list">
+                    <p class="empty">No dishes added yet.</p>
+                </div>
+
+                <div class="total">
+                    <span>Total:</span>
+                    <span id="total">0.00 €</span>
+                </div>
+
+                <button class="bill-btn" onclick="showBill()">
+                    Generate Bill
+                </button>
+            </section>
+
+        </div>
+    </div>
+
+</body>
+</html>
